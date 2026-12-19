@@ -2,8 +2,6 @@
 
 
 
-\*\*SkillMe Internship - Week 1 Project\*\*  
-
 \*Java Console Application\*
 
 
@@ -253,20 +251,3 @@ Enter Initial Stock Quantity: 10
 
 
 \---
-
-
-
-\## 👨‍💻 Author
-
-
-
-\*\*Priya Mishra\*\*  
-
-SkillMe Java/Spring Boot Internship  
-
-Week 1 Submission
-
-
-
-\---
-
